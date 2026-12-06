@@ -1,0 +1,9 @@
+C:\Users\朱锐\RiderProjects\ConsoleApplication1\ConsoleApplication1\obj\Debug\ConsoleApplication1.csproj.AssemblyReference.cache
+C:\Users\朱锐\RiderProjects\ConsoleApplication1\ConsoleApplication1\obj\Debug\ConsoleApplication1.csproj.CoreCompileInputs.cache
+C:\Users\朱锐\RiderProjects\ConsoleApplication1\ConsoleApplication1\bin\Debug\ConsoleApplication1.exe
+C:\Users\朱锐\RiderProjects\ConsoleApplication1\ConsoleApplication1\bin\Debug\ConsoleApplication1.pdb
+C:\Users\朱锐\RiderProjects\ConsoleApplication1\ConsoleApplication1\obj\Debug\ConsoleApplication1.exe
+C:\Users\朱锐\RiderProjects\ConsoleApplication1\ConsoleApplication1\obj\Debug\ConsoleApplication1.pdb
+C:\Users\朱锐\RiderProjects\ConsoleApplication1\ConsoleApplication1\bin\Debug\MathLib.dll
+C:\Users\朱锐\RiderProjects\ConsoleApplication1\ConsoleApplication1\bin\Debug\MathLib.pdb
+C:\Users\朱锐\RiderProjects\ConsoleApplication1\ConsoleApplication1\obj\Debug\ConsoleA.9CC02815.Up2Date
