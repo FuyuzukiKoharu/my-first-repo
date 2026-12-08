@@ -1,0 +1,6 @@
+C:\Users\朱锐\RiderProjects\MyClass\MyClass\bin\Debug\MyClass.exe
+C:\Users\朱锐\RiderProjects\MyClass\MyClass\bin\Debug\MyClass.pdb
+C:\Users\朱锐\RiderProjects\MyClass\MyClass\obj\Debug\MyClass.csproj.AssemblyReference.cache
+C:\Users\朱锐\RiderProjects\MyClass\MyClass\obj\Debug\MyClass.csproj.CoreCompileInputs.cache
+C:\Users\朱锐\RiderProjects\MyClass\MyClass\obj\Debug\MyClass.exe
+C:\Users\朱锐\RiderProjects\MyClass\MyClass\obj\Debug\MyClass.pdb
