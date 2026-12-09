@@ -1,0 +1,6 @@
+C:\Users\朱锐\RiderProjects\TryToUseSum\TryToUseSum\bin\Debug\TryToUseSum.exe
+C:\Users\朱锐\RiderProjects\TryToUseSum\TryToUseSum\bin\Debug\TryToUseSum.pdb
+C:\Users\朱锐\RiderProjects\TryToUseSum\TryToUseSum\obj\Debug\TryToUseSum.csproj.AssemblyReference.cache
+C:\Users\朱锐\RiderProjects\TryToUseSum\TryToUseSum\obj\Debug\TryToUseSum.csproj.CoreCompileInputs.cache
+C:\Users\朱锐\RiderProjects\TryToUseSum\TryToUseSum\obj\Debug\TryToUseSum.exe
+C:\Users\朱锐\RiderProjects\TryToUseSum\TryToUseSum\obj\Debug\TryToUseSum.pdb
