@@ -1,0 +1,6 @@
+C:\Users\朱锐\RiderProjects\Loop and Recursion\Loop and Recursion\obj\Debug\Loop and Recursion.csproj.AssemblyReference.cache
+C:\Users\朱锐\RiderProjects\Loop and Recursion\Loop and Recursion\obj\Debug\Loop and Recursion.csproj.CoreCompileInputs.cache
+C:\Users\朱锐\RiderProjects\Loop and Recursion\Loop and Recursion\bin\Debug\Loop_and_Recursion.exe
+C:\Users\朱锐\RiderProjects\Loop and Recursion\Loop and Recursion\bin\Debug\Loop_and_Recursion.pdb
+C:\Users\朱锐\RiderProjects\Loop and Recursion\Loop and Recursion\obj\Debug\Loop_and_Recursion.exe
+C:\Users\朱锐\RiderProjects\Loop and Recursion\Loop and Recursion\obj\Debug\Loop_and_Recursion.pdb
